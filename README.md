@@ -23,3 +23,12 @@ CI runs the unit tests and reports line coverage. For API and UI, CI checks that
 - **PC releases** — Prepared builds in Steamworks and Epic Games Developer Portal, created Steam beta branches and checked updates, DLC, Steam Cloud and Steam Deck compatibility.
 - **Diagnostics** — Investigated crashes using backend logs, crash dumps and call stacks in Visual Studio. Compared frame rates, CPU and GPU load, and memory use across PC configurations.
 - **Team coordination** — Planned daily checks for a QA team that peaked at around 20 people, covered for the QA Lead and helped onboard about five colleagues.
+
+## Learning Journey
+
+These coursework projects show how my approach to testing changed as I learned Python.
+
+1. [qa_python](https://github.com/BukaShKaZavr/qa_python) — I used pytest fixtures and parametrization to test book titles, genres and favorites.
+2. [Sprint_5](https://github.com/BukaShKaZavr/Sprint_5/tree/develop) — I wrote Selenium tests for registration, sign-in and posting an ad. The tests interact directly with page elements.
+3. [Sprint_6](https://github.com/BukaShKaZavr/Sprint_6) — I moved locators and actions into page objects and tested both entry points to the scooter order form.
+4. [Sprint_7](https://github.com/BukaShKaZavr/Sprint_7) — I used Requests to test courier accounts and orders, including how the API handles missing fields and invalid credentials.
